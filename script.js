@@ -155,7 +155,7 @@ const ARTICLES = [
 ];
 const LEADERS = [
   ["PEMBINA", "Drs. Yonan Arifin, S.H., M.M.", "Advokat Senior", "YA"],
-  ["PENASEHAT", "Dr. Ahmad Faiq, S.H., M.H.", "Advokat Senior", "AF"],
+  ["PENASEHAT", "Assoc. Prof. Dr. Ahmad Faiq, S.H., M.H.", "Advokat Senior", "AF"],
   ["KETUA", "Dr. Ir. Hj. Nanik Minarni, M.M.", "", "NM"],
 ];
 const CATEGORIES = [
